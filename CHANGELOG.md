@@ -5,6 +5,21 @@ Breaking changes may occur between minor versions prior to the v1 release; after
 
 <!-- towncrier release notes start -->
 
+## 0.0.3
+
+### Features
+
+- Allowed pandas 3 (``pandas>=2.2,<4``). ([#23](https://github.com/epic-open-source/evaluation-instruments/issues/23))
+
+### Bugfixes
+
+- Remove jupyterlab as requirement ([#17](https://github.com/epic-open-source/evaluation-instruments/issues/17))
+
+### Misc
+
+- [#19](https://github.com/epic-open-source/evaluation-instruments/issues/19)
+
+
 ## 0.0.2
 
 ### Features
